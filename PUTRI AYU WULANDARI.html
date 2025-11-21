@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Pelajari pentingnya daur ulang barang bekas untuk menjaga kelestarian bumi. Temukan manfaat, inspirasi, dan cara berkontribusi terhadap lingkungan yang lebih sehat.">
+  <title>Daur Ulang Barang Bekas | Selamatkan Bumi Kita 🌏</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #e3f2ed, #c7f0e4, #f0fdf4);
+      background-size: 300% 300%;
+      animation: gradientBG 12s ease infinite;
+      color: #1b4332;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(33, 95, 68, 0.8);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 60px;
+      color: #fff;
+      z-index: 999;
+      transition: all 0.4s ease;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+
+    nav h1 {
+      font-size: 1.6em;
+      font-weight: 700;
+      color: #e9f7e1;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #e9f7a3;
+    }
+
+    header {
+      background: linear-gradient(120deg, rgba(56,142,60,0.85), rgba(38,198,218,0.75)),
+                  url("https://images.unsplash.com/photo-1582719426031-7a3b0d0d95c5?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.3);
+    }
+
+    header h2 {
+      font-size: 3em;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-shadow: 2px 3px 10px rgba(0,0,0,0.4);
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.25em;
+      max-width: 700px;
+      line-height: 1.7;
+      color: #e0f7ea;
+    }
+
+    main {
+      max-width: 1100px;
+      background: linear-gradient(145deg, #ffffff, #f2fef9);
+      margin: 100px auto;
+      padding: 70px;
+      border-radius: 25px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    section {
+      margin-bottom: 80px;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeUp 1s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h2 {
+      font-size: 2em;
+      color: #1b4332;
+      border-left: 6px solid #52b788;
+      padding-left: 15px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.8;
+      color: #2f5d4a;
+    }
+
+    .image-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin: 40px 0;
+    }
+
+    .image-gallery img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      transition: all 0.4s ease;
+    }
+
+    .image-gallery img:hover {
+      transform: scale(1.06);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+      filter: brightness(1.05);
+    }
+
+    button {
+      background: linear-gradient(120deg, #52b788, #40916c, #2d6a4f);
+      background-size: 200% 200%;
+      color: white;
+      border: none;
+      padding: 14px 32px;
+      font-size: 1.05em;
+      border-radius: 30px;
+      cursor: pointer;
+      display: block;
+      margin: 30px auto;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      transition: all 0.4s ease;
+      animation: gradientShift 5s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    }
+
+    .kalkulator {
+      background: linear-gradient(145deg, #f4faf7, #e3f8ee);
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      margin-bottom: 40px;
+    }
+
+    .kalkulator label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .kalkulator input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1.5px solid #a3bfa7;
+      font-size: 1em;
+      transition: all 0.3s ease;
+    }
+
+    .kalkulator input:focus {
+      border-color: #52b788;
+      box-shadow: 0 0 10px rgba(82,183,136,0.4);
+      outline: none;
+    }
+
+    .kalkulator #hasil {
+      margin-top: 12px;
+      font-weight: bold;
+      color: #1b4332;
+    }
+
+    #tips, #edukasi {
+      display: none;
+      opacity: 0;
+      background: #eaf6ed;
+      border-left: 5px solid #3ba36c;
+      padding: 25px;
+      border-radius: 15px;
+      transition: all 0.6s ease;
+      box-shadow: inset 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    #tips.show, #edukasi.show {
+      display: block;
+      opacity: 1;
+    }
+
+    footer {
+      text-align: center;
+      background: linear-gradient(90deg, #2d6a4f, #40916c, #52b788);
+      color: #f1faee;
+      padding: 40px 20px;
+      border-radius: 25px 25px 0 0;
+      box-shadow: 0 -5px 25px rgba(0,0,0,0.1);
+    }
+
+    footer p {
+      margin: 5px;
+      font-size: 1em;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        padding: 15px 25px;
+      }
+
+      main {
+        padding: 40px 25px;
+      }
+
+      header h2 {
+        font-size: 2.2em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <h1>Daur Ulang</h1>
+    <ul>
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+      <li><a href="#kalkulator">Kalkulator</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <header id="beranda">
+    <h2>Daur Ulang Barang Bekas 🌿</h2>
+    <p>
+      Dari tangan kita, bumi bisa lebih bersih.  
+      Dengan mendaur ulang, kita bukan hanya mengurangi limbah, tapi juga memberi kehidupan baru bagi barang-barang lama.
+    </p>
+  </header>
+
+  <main>
+    <section id="tentang">
+      <h2>Mengapa Daur Ulang Itu Penting?</h2>
+      <p>
+        Daur ulang membantu menjaga keberlanjutan bumi. Dengan mengurangi produksi sampah, kita turut melindungi ekosistem, menghemat energi, dan menekan emisi karbon.
+        Proses sederhana ini memiliki dampak besar terhadap masa depan bumi dan kehidupan generasi mendatang.
+      </p>
+      <p>
+        Banyak barang yang tampak tidak berguna sebenarnya dapat disulap menjadi karya seni dan barang berguna baru — mulai dari botol plastik, kardus, hingga kaleng bekas.
+        Daur ulang juga dapat menjadi peluang ekonomi kreatif yang ramah lingkungan.
+      </p>
+    </section>
+
+    <section id="galeri">
+      <h2>Inspirasi Barang Daur Ulang</h2>
+      <div class="image-gallery">
+        <img src="https://i.ytimg.com/vi/dA9XRUFdKwg/maxresdefault.jpg" alt="Pot tanaman dari botol plastik bekas">
+        <img src="http://grosirmesin.com/wp-content/uploads/2016/12/lampu-hias-botol-plastik.jpg" alt="Lampu hias dari botol bekas">
+        <img src="https://i.ytimg.com/vi/oAxAaNZm5ao/maxresdefault.jpg" alt="Kerajinan tangan dari kertas bekas">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.4SA-nc2lx8Px658uWIqQXgHaEK?pid=Api&P=0&h=220" alt="Produk ramah lingkungan hasil daur ulang">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.udPNBbxh43660gE9MLn_lgHaEK?pid=Api&P=0&h=220" alt="Produk ramah lingkungan hasil daur ulang">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.Qvq9Kzj9nC4JOtUBgF833AHaEK?pid=Api&P=0&h=220" alt="Produk ramah lingkungan hasil daur ulang">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.ey-f5_UKWi8Znu3Z2q51xQHaEK?pid=Api&P=0&h=220" alt="Produk ramah lingkungan hasil daur ulang">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.6zaPvjSRUJkx32UnncDq5QHaEK?pid=Api&P=0&h=220" alt="Produk ramah lingkungan hasil daur ulang">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.iozQzCtQYZdLMTSuG6ogDAHaEK?pid=Api&P=0&h=220" alt="Produk ramah lingkungan hasil daur ulang">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.Tn9MFRZ63qROnXQH_U3YLwHaEK?pid=Api&P=0&h=220" alt="Produk ramah lingkungan hasil daur ulang">
+      </div>
+
+      <button id="showTipsBtn">💡 Lihat Tips Daur Ulang</button>
+      <div id="tips">
+        <ol>
+          <li>Pisahkan barang bekas berdasarkan jenisnya.</li>
+          <li>Bersihkan sebelum digunakan kembali agar tidak menimbulkan bau.</li>
+          <li>Kreasikan barang bekas menjadi kerajinan unik.</li>
+          <li>Gunakan wadah yang bisa dipakai berulang kali.</li>
+          <li>Serahkan barang sulit didaur ulang ke pusat pengelolaan sampah.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="kalkulator">
+      <h2>🧮 Kalkulator Harga Barang Bekas</h2>
+      <div class="kalkulator">
+        <label for="berat">Berat barang (kg):</label>
+        <input type="number" id="berat" placeholder="Masukkan berat (kg)..." step="0.1" min="0">
+
+        <label for="harga">Harga per kilo (Rp):</label>
+        <input type="number" id="harga" placeholder="Masukkan harga per kilo..." min="0">
+
+        <button onclick="hitungTotal()">Hitung Total</button>
+        <p id="hasil"></p>
+      </div>
+
+      <button id="showEdukasiBtn">📘 Tampilkan Edukasi Lingkungan</button>
+      <div id="edukasi">
+        <p>
+          Setiap tahun, jutaan ton plastik berakhir di laut dan mencemari kehidupan biota laut.  
+          Dengan mendaur ulang dan mengurangi penggunaan plastik sekali pakai, kita turut melindungi laut dan bumi.
+        </p>
+        <p>
+          Mari ubah kebiasaan mulai dari hal kecil — membawa botol minum sendiri, menggunakan tas kain, dan memilah sampah di rumah.
+        </p>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Hubungi Kami 🌏</h2>
+      <p>
+        Punya ide kreatif atau ingin bergabung dalam gerakan daur ulang nasional?  
+        Hubungi kami untuk kolaborasi, edukasi, dan aksi nyata menjaga lingkungan.
+      </p>
+      <p><strong>Email:</strong> <a href="mailto:info@daurulang.id">info@daurulang.id</a></p>
+      <p><strong>Instagram:</strong> <a href="#">@daurulang.id</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Daur Ulang Indonesia</p>
+    <p>💚 Bersama Kita Selamatkan Bumi</p>
+  </footer>
+
+  <script>
+    const toggleSection = (btnId, sectionId) => {
+      const btn = document.getElementById(btnId);
+      const section = document.getElementById(sectionId);
+      btn.addEventListener("click", () => {
+        section.classList.toggle("show");
+        btn.textContent = section.classList.contains("show")
+          ? "🔒 Sembunyikan"
+          : (btnId === "showTipsBtn" ? "💡 Lihat Tips Daur Ulang" : "📘 Tampilkan Edukasi Lingkungan");
+      });
+    };
+
+    toggleSection("showTipsBtn", "tips");
+    toggleSection("showEdukasiBtn", "edukasi");
+
+    function hitungTotal() {
+      const berat = parseFloat(document.getElementById("berat").value);
+      const harga = parseFloat(document.getElementById("harga").value);
+      const hasil = document.getElementById("hasil");
+
+      if (!berat || !harga || berat < 0 || harga < 0) {
+        hasil.style.color = "red";
+        hasil.textContent = "Masukkan nilai yang valid!";
+        return;
+      }
+
+      const total = berat * harga;
+      hasil.style.color = "#1b4332";
+      hasil.textContent = `💰 Total Harga: Rp ${total.toLocaleString("id-ID")}`;
+    }
+  </script>
+</body>
+</html>
